@@ -22,6 +22,7 @@ exports.BrowserWindowsPage = class BrowserWindowsPage {
         await newTab.waitForLoadState('domcontentloaded');
         await expect(newTab).toHaveURL(/practice/i);
         await newTab.close();
+        console.log('The tab has been verified and closed!');
     }
 
     async verifyNewWindow() {
@@ -33,5 +34,6 @@ exports.BrowserWindowsPage = class BrowserWindowsPage {
         await newWindow.waitForLoadState('domcontentloaded');
         await expect(newWindow).toHaveURL(/practice/i);
         await newWindow.close();
+        console.log('The window has been verified and closed!');
     }
 };

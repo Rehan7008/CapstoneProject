@@ -22,5 +22,8 @@ exports.AlertsPage = class AlertsPage {
 
         await this.promptButton.click();
         await expect(this.promptResult).toHaveText(`You entered ${inputText}`);
+
+        const promptMessage =  await this.promptResult.textContent();
+        console.log('Prompt Message::', promptMessage); 
     }
 };

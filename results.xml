@@ -1,54 +1,10 @@
-<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="103.696879">
-<testsuite name="test\projectTest.spec.js" timestamp="2026-12-14T13:28:37.049Z" hostname="" tests="1" failures="1" skipped="0" time="97.138" errors="0">
-<testcase name="Practice Page  › activites inside practice page" classname="test\projectTest.spec.js" time="97.138">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="12.784319000000018">
+<testsuite name="test\projectTest.spec.js" timestamp="2026-12-14T17:50:55.670Z" hostname="" tests="1" failures="0" skipped="0" time="11.002" errors="0">
+<testcase name="Practice Page  › activites inside practice page" classname="test\projectTest.spec.js" time="11.002">
 <system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\test-projectTest-Practice--756b1-ivites-inside-practice-page\error-context.md]]
-
-[[ATTACHMENT|test-results\test-projectTest-Practice--756b1-ivites-inside-practice-page\trace.zip]]
+<![CDATA[Result message: Last Action: You clicked "Edit"
 ]]>
 </system-out>
-<failure message="expect(locator).toBeHidden() failed" type="expect.toBeHidden">
-<![CDATA[  test\projectTest.spec.js:86:5 › Practice Page  › activites inside practice page › Accordian tests 
-
-    Error: expect(locator).toBeHidden() failed
-
-    Locator:  locator('#section1-content')
-    Expected: hidden
-    Received: visible
-    Timeout:  6000ms
-
-    Call log:
-      - Expect "toBeHidden" locator('#section1-content') with timeout 6000ms
-      - waiting for locator('#section1-content')
-        16 × locator resolved to <div id="section1-content" class="px-6 py-4 border-t bg-white text-gray-600 text-sm leading-relaxed animate-in fade-in slide-in-from-top-2 duration-200">…</div>
-           - unexpected value "visible"
-
-
-       at pages\Widgets\accordianPage.js:20
-
-      18 |         // Collapse if currently expanded, then expand again
-      19 |         await this.accordianHeading.click();
-    > 20 |         await expect(this.accordianContent).toBeHidden();
-         |                                             ^
-      21 |
-      22 |         await this.accordianHeading.click();
-      23 |         await expect(this.accordianContent).toBeVisible();
-        at AccordianPage.toggleFirstAccordian (C:\Capstone Project\tests\pages\Widgets\accordianPage.js:20:45)
-        at C:\Capstone Project\tests\test\projectTest.spec.js:191:13
-        at C:\Capstone Project\tests\test\projectTest.spec.js:187:9
-
-    Error Context: ..\test-results\test-projectTest-Practice--756b1-ivites-inside-practice-page\error-context.md
-
-    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\test-projectTest-Practice--756b1-ivites-inside-practice-page\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\test-projectTest-Practice--756b1-ivites-inside-practice-page\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
 </testcase>
 </testsuite>
 </testsuites>

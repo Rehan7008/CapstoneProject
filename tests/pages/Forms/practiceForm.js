@@ -98,5 +98,6 @@ exports.PracticeFormPage = class PracticeFormPage {
         await expect(this.closeModalButton).toBeVisible();
         await this.closeModalButton.click();
         await expect(this.modalContainer).toBeHidden();
+        console.log('The modal has been verified and closed!');
     }
 }; 

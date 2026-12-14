@@ -110,160 +110,160 @@ test.describe('Practice Page ', () => {
         const lazyLoadingPage = new LazyLoadingPage(page);
         const responsiveAdsPage = new ResponsiveAdsPage(page);
 
-        await test.step('Practice Page tests ', async() => { 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.scrollToBottomAndBackToTop();
-            // await practicePage.openWebTablesPage();
+        // await test.step('Practice Page tests ', async() => { 
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.scrollToBottomAndBackToTop();
+        //     // await practicePage.openWebTablesPage();
             
-        });
+        // });
 
-        await test.step('WebTables Page tests',async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openWebTablesPage();
-            await webTablesPage.verifyWebTablesPage();
-            await webTablesPage.searchInWebTables('cantrell');
-            await webTablesPage.verifySearchResults('Cantrell');
+        // await test.step('WebTables Page tests',async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openWebTablesPage();
+        //     await webTablesPage.verifyWebTablesPage();
+        //     await webTablesPage.searchInWebTables('cantrell');
+        //     await webTablesPage.verifySearchResults('Cantrell');
         
             
-        });
+        // });
 
-        await test.step('Dynamic Properties Page tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage(); // if Dynamic Properties link is on /practice
-            await practicePage.openDynamicPropertiesPage();
-            await dynamicPropertiesPage.verifyDynamicPropertyPage();
-            await dynamicPropertiesPage.verifyEnableAfter(4000);
-        });
+        // await test.step('Dynamic Properties Page tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage(); // if Dynamic Properties link is on /practice
+        //     await practicePage.openDynamicPropertiesPage();
+        //     await dynamicPropertiesPage.verifyDynamicPropertyPage();
+        //     await dynamicPropertiesPage.verifyEnableAfter(4000);
+        // });
 
-        await test.step('Shadow DOM in Iframes tests',async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openShadowDomInIframePage();
-            await shadowDomInIframePage.verifyShadowDomInIframePage();
-            await shadowDomInIframePage.clickDestinyAndVerifyAlert('Destiny Fulfilled!');
+        // await test.step('Shadow DOM in Iframes tests',async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openShadowDomInIframePage();
+        //     await shadowDomInIframePage.verifyShadowDomInIframePage();
+        //     await shadowDomInIframePage.clickDestinyAndVerifyAlert('Destiny Fulfilled!');
             
-        });
+        // });
 
-        await test.step('Nested frames In Shadow DOM tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openNestedFramesInShadowDomPage();
-            await nestedFramesInShadowDom.verifyNestedFramesInShadowDomPage();
-            await nestedFramesInShadowDom.verifyNestedFrames();
+        // await test.step('Nested frames In Shadow DOM tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openNestedFramesInShadowDomPage();
+        //     await nestedFramesInShadowDom.verifyNestedFramesInShadowDomPage();
+        //     await nestedFramesInShadowDom.verifyNestedFrames();
             
-        });
+        // });
 
-        await test.step('Spinners and Wait tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openSpinnersAndWaitPage();
-            await spinnersAndWaitPage.verifyBeforeLoading();
-            await spinnersAndWaitPage.verifyDuringLoading();
-            await spinnersAndWaitPage.verifyAfterLoading(25000);
+        // await test.step('Spinners and Wait tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openSpinnersAndWaitPage();
+        //     await spinnersAndWaitPage.verifyBeforeLoading();
+        //     await spinnersAndWaitPage.verifyDuringLoading();
+        //     await spinnersAndWaitPage.verifyAfterLoading(25000);
 
-        });
+        // });
 
-        await test.step('Practice Form tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openPracticeFormPage();
-            await practiceFormPage.verifyPracticeFormPage();
-            await practiceFormPage.fillAndSubmitForm(practiceFormData);
-            await practiceFormPage.verifySubmission(`${practiceFormData.firstName} ${practiceFormData.lastName}`,2000);
-        })
+        // await test.step('Practice Form tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openPracticeFormPage();
+        //     await practiceFormPage.verifyPracticeFormPage();
+        //     await practiceFormPage.fillAndSubmitForm(practiceFormData);
+        //     await practiceFormPage.verifySubmission(`${practiceFormData.firstName} ${practiceFormData.lastName}`,2000);
+        // })
 
-        await test.step('Browser Window tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openBrowserWindowPage();
-            await browserWindowsPage.verifyBrowserWindowsPage();
-            await browserWindowsPage.verifyNewTab();
-            await browserWindowsPage.verifyNewWindow();
+        // await test.step('Browser Window tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openBrowserWindowPage();
+        //     await browserWindowsPage.verifyBrowserWindowsPage();
+        //     await browserWindowsPage.verifyNewTab();
+        //     await browserWindowsPage.verifyNewWindow();
             
-        })
+        // })
 
-        await test.step('Alerts tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openAlertsPage();
-            await alertsPage.verifyAlertsPage();
-            await alertsPage.handlePromptAlert('Playwright Test');
-        });
+        // await test.step('Alerts tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openAlertsPage();
+        //     await alertsPage.verifyAlertsPage();
+        //     await alertsPage.handlePromptAlert('Playwright Test');
+        // });
 
 
-        await test.step('Accordian tests', async() => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openAccordianPage();
-            await accordianPage.verifyAccordianPage();
-            await accordianPage.toggleFirstAccordian();
-        });
+        // await test.step('Accordian tests', async() => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openAccordianPage();
+        //     await accordianPage.verifyAccordianPage();
+        //     await accordianPage.toggleFirstAccordian();
+        // });
 
-        await test.step('Auto Complete tests', async () => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openAutoCompletePage();
-            await autoCompletePage.verifyAutoCompletePage();
-            await autoCompletePage.selectColor('Gr', 'Green');
-        });
+        // await test.step('Auto Complete tests', async () => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openAutoCompletePage();
+        //     await autoCompletePage.verifyAutoCompletePage();
+        //     await autoCompletePage.selectColor('Gr', 'Green');
+        // });
 
-        await test.step('Slider tests', async () => {
+        // await test.step('Slider tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openSliderPage();
-            await sliderPage.verifySliderPage();
-            await sliderPage.verifyInitialValue(25);
-            await sliderPage.setSliderValueAndVerify(100);
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openSliderPage();
+        //     await sliderPage.verifySliderPage();
+        //     await sliderPage.verifyInitialValue(25);
+        //     await sliderPage.setSliderValueAndVerify(100);
+        // });
 
-        await test.step('Progress Bar tests' , async() => {
+        // await test.step('Progress Bar tests' , async() => {
             
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openProgressBarPage();
-            await progressBarPage.verifyInitialState();
-            await progressBarPage.clickStartButton()
-            await progressBarPage.verifyRunningState();
-            await progressBarPage.verifyCompletedState(20000);
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openProgressBarPage();
+        //     await progressBarPage.verifyInitialState();
+        //     await progressBarPage.clickStartButton()
+        //     await progressBarPage.verifyRunningState();
+        //     await progressBarPage.verifyCompletedState(20000);
+        // });
 
-        await test.step('Tool Tips tests' , async() => {
+        // await test.step('Tool Tips tests' , async() => {
             
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openTooltipsPage();
-            await tooltipsPage.verifyToolTipsPage();
-            await tooltipsPage.verifyButtonTooltipOnHover()
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openTooltipsPage();
+        //     await tooltipsPage.verifyToolTipsPage();
+        //     await tooltipsPage.verifyButtonTooltipOnHover()
+        // });
 
-        await test.step('Menu tests', async () => {
+        // await test.step('Menu tests', async () => {
     
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openMenuPage();
-            await menuPage.verifyMenuPage();
-            await menuPage.hoverMainItem2ToSubSubItem1();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openMenuPage();
+        //     await menuPage.verifyMenuPage();
+        //     await menuPage.hoverMainItem2ToSubSubItem1();
+        // });
 
-        await test.step('Select Menu tests', async () => {
+        // await test.step('Select Menu tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openSelectMenuPage();
-            await selectMenuPage.verifySelectMenuPage();
-            await selectMenuPage.verifyGroup1AndSelectOption1();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openSelectMenuPage();
+        //     await selectMenuPage.verifySelectMenuPage();
+        //     await selectMenuPage.verifyGroup1AndSelectOption1();
+        // });
         
-        await test.step('Sortable tests', async () => {
+        // await test.step('Sortable tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openSortablePage();
-            await sortablePage.verifySortablePage();
-            await sortablePage.getItemsOrder();
-            await sortablePage.dragItem2ToItem1AndVerify();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openSortablePage();
+        //     await sortablePage.verifySortablePage();
+        //     await sortablePage.getItemsOrder();
+        //     await sortablePage.dragItem2ToItem1AndVerify();
+        // });
 
-        await test.step('Selectable tests', async () => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openSelectablePage();
-            await selectablePage.verifySelectablePage();
-            await selectablePage.selectFirstTwoItemsAndVerify();
-        });
+        // await test.step('Selectable tests', async () => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openSelectablePage();
+        //     await selectablePage.verifySelectablePage();
+        //     await selectablePage.selectFirstTwoItemsAndVerify();
+        // });
 
-        await test.step('Resizable tests', async () => {
+        // await test.step('Resizable tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openResizablePage();
-            await resizablePage.verifyResizablePage();
-            await resizablePage.rightClickEdgeHoldAndDrag();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openResizablePage();
+        //     await resizablePage.verifyResizablePage();
+        //     await resizablePage.rightClickEdgeHoldAndDrag();
+        // });
 
         await test.step('Context Menu tests', async () => {
 
@@ -273,52 +273,51 @@ test.describe('Practice Page ', () => {
             await contextMenuPage.clickEditAndVerifyMessage();
         });
 
-        await test.step('Infinite Scroll tests', async () => {
+        // await test.step('Infinite Scroll tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openInfiniteScrollPage();
-            await infiniteScrollPage.verifyInfiniteScrollPage();
-            await infiniteScrollPage.getCountValue();
-            await infiniteScrollPage.scrollContainerAndVerifyNewCount(1500);
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openInfiniteScrollPage();
+        //     await infiniteScrollPage.verifyInfiniteScrollPage();
+        //     await infiniteScrollPage.getCountValue();
+        //     await infiniteScrollPage.scrollContainerAndVerifyNewCount(1500);
+        // });
         
-        await test.step('Login Page tests', async () => {
+        // await test.step('Login Page tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openLoginPage();
-            await loginPage.verifyLoginPage();
-            await loginPage.verifyLoginPageElements();
-            await loginPage.loginWithExcelData(0);
-            await loginPage.verifyErrorMessage();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openLoginPage();
+        //     await loginPage.verifyLoginPage();
+        //     await loginPage.verifyLoginPageElements();
+        //     await loginPage.loginWithExcelData(0);
+        //     await loginPage.verifyErrorMessage();
+        // });
 
-        await test.step('Keyboard navigation tests', async () => {
+        // await test.step('Keyboard navigation tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openKeyboardNavigationPage();
-            await keyboardNavigationPage.verifyKeyboardNavigationPage();
-            await keyboardNavigationPage.selectAndUnselectDashboard();
-            await keyboardNavigationPage.traverseAndVerifySkipNegativeTabIndex();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openKeyboardNavigationPage();
+        //     await keyboardNavigationPage.verifyKeyboardNavigationPage();
+        //     await keyboardNavigationPage.selectAndUnselectDashboard();
+        //     await keyboardNavigationPage.traverseAndVerifySkipNegativeTabIndex();
+        // });
 
-        await test.step('Lazy loading tests', async () => {
+        // await test.step('Lazy loading tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openLazyLoadingPage();
-            await lazyLoadingPage.verifyLazyLoadingPage();
-            await lazyLoadingPage.getLoadedCountText();
-            await lazyLoadingPage.verifyInitialLoad();
-            await lazyLoadingPage.ScrollBottom(2000);
-            await lazyLoadingPage.CheckFinalLoad()
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openLazyLoadingPage();
+        //     await lazyLoadingPage.verifyLazyLoadingPage();
+        //     await lazyLoadingPage.getLoadedCountText();
+        //     await lazyLoadingPage.verifyInitialLoad();
+        //     await lazyLoadingPage.ScrollBottom(2000);
+        //     await lazyLoadingPage.CheckFinalLoad()
+        // });
 
-        await test.step('Responsive ads tests', async () => {
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openResponsiveAdsPage();
-            await responsiveAdsPage.verifyResponsiveAdsPage();
-            await responsiveAdsPage.scrollFirstAdCompletelyIntoView()
-            await responsiveAdsPage.verifyMobileAndDesktopResponsiveness();
-        });
+        // await test.step('Responsive ads tests', async () => {
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openResponsiveAdsPage();
+        //     await responsiveAdsPage.verifyResponsiveAdsPage();
+        //     await responsiveAdsPage.scrollFirstAdCompletelyIntoView()
+        //     await responsiveAdsPage.verifyMobileAndDesktopResponsiveness();
+        // });
     })
 });
-

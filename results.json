@@ -1,12 +1,6 @@
 {
   "config": {
-    "argv": [
-      "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Capstone Project\\node_modules\\@playwright\\test\\cli.js",
-      "test",
-      "tests/test/projectTest.spec.js",
-      "--ui"
-    ],
+    "argv": [],
     "configFile": "C:\\Capstone Project\\playwright.config.js",
     "rootDir": "C:/Capstone Project/tests",
     "failOnFlakyTests": false,
@@ -62,11 +56,6 @@
           "headless": false,
           "launchOptions": {
             "slowMo": 1000
-          },
-          "trace": {
-            "mode": "on",
-            "sources": false,
-            "live": true
           }
         },
         "dependencies": [],
@@ -109,8 +98,8 @@
     },
     "shard": null,
     "tags": [],
-    "updateSnapshots": "default",
-    "updateSourceMethod": "patch",
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
     "version": "1.65.2",
     "workers": 8,
     "webServer": null
@@ -131,7 +120,7 @@
           "specs": [
             {
               "title": "activites inside practice page",
-              "ok": false,
+              "ok": true,
               "tags": [],
               "tests": [
                 {
@@ -142,107 +131,30 @@
                   "projectName": "",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 3,
                       "parallelIndex": 0,
-                      "status": "failed",
-                      "duration": 97138,
-                      "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#section1-content')\nExpected: hidden\nReceived: visible\nTimeout:  6000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#section1-content') with timeout 6000ms\u001b[22m\n\u001b[2m  - waiting for locator('#section1-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <div id=\"section1-content\" class=\"px-6 py-4 border-t bg-white text-gray-600 text-sm leading-relaxed animate-in fade-in slide-in-from-top-2 duration-200\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#section1-content')\nExpected: hidden\nReceived: visible\nTimeout:  6000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#section1-content') with timeout 6000ms\u001b[22m\n\u001b[2m  - waiting for locator('#section1-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <div id=\"section1-content\" class=\"px-6 py-4 border-t bg-white text-gray-600 text-sm leading-relaxed animate-in fade-in slide-in-from-top-2 duration-200\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n    at AccordianPage.toggleFirstAccordian (C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js:20:45)\n    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:191:13\n    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:187:9",
-                        "location": {
-                          "file": "C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js",
-                          "column": 45,
-                          "line": 20
-                        },
-                        "snippet": "\u001b[90m   at \u001b[39mpages\\Widgets\\accordianPage.js:20\n\n \u001b[90m 18 |\u001b[39m         \u001b[90m// Collapse if currently expanded, then expand again\u001b[39m\n \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianHeading\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianContent)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianHeading\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianContent)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m"
-                      },
-                      "errors": [
+                      "status": "passed",
+                      "duration": 11002,
+                      "errors": [],
+                      "stdout": [
                         {
-                          "location": {
-                            "file": "C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js",
-                            "column": 45,
-                            "line": 20
-                          },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#section1-content')\nExpected: hidden\nReceived: visible\nTimeout:  6000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#section1-content') with timeout 6000ms\u001b[22m\n\u001b[2m  - waiting for locator('#section1-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <div id=\"section1-content\" class=\"px-6 py-4 border-t bg-white text-gray-600 text-sm leading-relaxed animate-in fade-in slide-in-from-top-2 duration-200\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mpages\\Widgets\\accordianPage.js:20\n\n \u001b[90m 18 |\u001b[39m         \u001b[90m// Collapse if currently expanded, then expand again\u001b[39m\n \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianHeading\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianContent)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianHeading\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianContent)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[2m    at AccordianPage.toggleFirstAccordian (C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js:20:45)\u001b[22m\n\u001b[2m    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:191:13\u001b[22m\n\u001b[2m    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:187:9\u001b[22m"
+                          "text": "Result message: Last Action: You clicked \"Edit\"\n"
                         }
                       ],
-                      "stdout": [],
                       "stderr": [],
                       "retry": 0,
                       "steps": [
                         {
-                          "title": "Practice Page tests ",
-                          "duration": 5157
-                        },
-                        {
-                          "title": "WebTables Page tests",
-                          "duration": 6617
-                        },
-                        {
-                          "title": "Dynamic Properties Page tests",
-                          "duration": 9101
-                        },
-                        {
-                          "title": "Shadow DOM in Iframes tests",
-                          "duration": 7612
-                        },
-                        {
-                          "title": "Nested frames In Shadow DOM tests",
-                          "duration": 5089
-                        },
-                        {
-                          "title": "Spinners and Wait tests",
-                          "duration": 9472
-                        },
-                        {
-                          "title": "Practice Form tests",
-                          "duration": 23242
-                        },
-                        {
-                          "title": "Browser Window tests",
-                          "duration": 8573
-                        },
-                        {
-                          "title": "Alerts tests",
-                          "duration": 5876
-                        },
-                        {
-                          "title": "Accordian tests",
-                          "duration": 12455,
-                          "error": {
-                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#section1-content')\nExpected: hidden\nReceived: visible\nTimeout:  6000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#section1-content') with timeout 6000ms\u001b[22m\n\u001b[2m  - waiting for locator('#section1-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <div id=\"section1-content\" class=\"px-6 py-4 border-t bg-white text-gray-600 text-sm leading-relaxed animate-in fade-in slide-in-from-top-2 duration-200\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n",
-                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#section1-content')\nExpected: hidden\nReceived: visible\nTimeout:  6000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeHidden\" locator('#section1-content') with timeout 6000ms\u001b[22m\n\u001b[2m  - waiting for locator('#section1-content')\u001b[22m\n\u001b[2m    16 × locator resolved to <div id=\"section1-content\" class=\"px-6 py-4 border-t bg-white text-gray-600 text-sm leading-relaxed animate-in fade-in slide-in-from-top-2 duration-200\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n    at AccordianPage.toggleFirstAccordian (C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js:20:45)\n    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:191:13\n    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:187:9",
-                            "location": {
-                              "file": "C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js",
-                              "column": 45,
-                              "line": 20
-                            },
-                            "snippet": "\u001b[90m   at \u001b[39mpages\\Widgets\\accordianPage.js:20\n\n \u001b[90m 18 |\u001b[39m         \u001b[90m// Collapse if currently expanded, then expand again\u001b[39m\n \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianHeading\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianContent)\u001b[33m.\u001b[39mtoBeHidden()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianHeading\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maccordianContent)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m"
-                          }
+                          "title": "Context Menu tests",
+                          "duration": 10366
                         }
                       ],
-                      "startTime": "2026-12-14T13:28:37.810Z",
+                      "startTime": "2026-12-14T17:50:56.218Z",
                       "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "C:\\Capstone Project\\test-results\\test-projectTest-Practice--756b1-ivites-inside-practice-page\\error-context.md"
-                        },
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Capstone Project\\test-results\\test-projectTest-Practice--756b1-ivites-inside-practice-page\\trace.zip"
-                        }
-                      ],
-                      "errorLocation": {
-                        "file": "C:\\Capstone Project\\tests\\pages\\Widgets\\accordianPage.js",
-                        "column": 45,
-                        "line": 20
-                      }
+                      "attachments": []
                     }
                   ],
-                  "status": "unexpected"
+                  "status": "expected"
                 }
               ],
               "id": "a8267dcc07e757b5bfd8-3f4d097ccf53805ed679",
@@ -257,11 +169,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-14T13:28:36.430Z",
-    "duration": 103696.879,
-    "expected": 0,
+    "startTime": "2026-12-14T17:50:55.113Z",
+    "duration": 12784.319000000018,
+    "expected": 1,
     "skipped": 0,
-    "unexpected": 1,
+    "unexpected": 0,
     "flaky": 0
   }
 }

@@ -43,6 +43,8 @@ exports.ContactPage = class ContactPage {
     async verifySuccessMessage() {
         await this.page.waitForSelector('text=Thank you for your message! We\'ll get back to you soon.', { timeout: 5000 });
         await expect(this.successMessage).toBeVisible();
-        console.log("success messsage:",this.successMessage)
+        
+        const message =  await this.successMessage.textContent();
+        console.log('Success message:', message);
     }
 }

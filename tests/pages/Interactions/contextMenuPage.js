@@ -28,5 +28,8 @@ exports.ContextMenuPage = class ContextMenuPage {
         await expect(this.resultMessage).toBeVisible();
         await expect(this.resultMessage).toContainText(/Last Action: You clicked "Edit"/i);
 
+        const result =  await this.resultMessage.textContent();
+        console.log('Result message:', result);
+
     }
 };
