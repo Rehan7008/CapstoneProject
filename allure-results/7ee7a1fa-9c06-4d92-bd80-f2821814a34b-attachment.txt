@@ -1,0 +1,3 @@
+Updated style: width: 250px; height: 250px;
+Initial item count: 10
+New item count: 20

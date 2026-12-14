@@ -1,0 +1,13 @@
+{
+  "firstName": "Aarav",
+  "lastName": "Nair",
+  "email": "aarav.nair@example.com",
+  "gender": "Male",
+  "mobile": "9876543210",
+  "dateOfBirth": "1998-05-15",
+  "hobbies": ["Sports", "Reading"],
+  "pictureRelativePath": "TestData/sample-image.jpg",
+  "currentAddress": "MG Road, Thiruvananthapuram, Kerala",
+  "state": "NCR",
+  "city": "Delhi"
+}
