@@ -86,8 +86,9 @@ npx playwright test tests/test/projectTest.spec.js
 | Existing Allure HTML report | `allure-report/` |
 | Existing Playwright HTML report | `playwright-report/` |
 | Last test run status | `test-results/.last-run.json` |
+| Screenshots for failed tests | `screenshots/failures/` |
 
-In the Playwright HTML report, open an individual test to see the status, steps, screenshots, video, and trace when those options are enabled.
+The configuration retains videos and traces for failed tests, saves screenshots only on failure, and the custom fixture also writes a full-page screenshot to `screenshots/failures/`. In the Playwright HTML report, open an individual test to inspect its steps and attachments.
 
 > Do not open `allure-report/index.html` directly. Opened as a plain file, it may remain on the loading screen. Use `npx allure serve allure-results` instead.
 
@@ -108,17 +109,26 @@ tests/
     Interactions/            Drag, scroll and resize interactions
     Performance/             Lazy loading
     Widgets/                 Accordions, menus, sliders and tooltips
+fixtures/
+  testFixtures.js            Custom Playwright fixture and failure screenshot hook
 utils/
   adBlock.js                 Blocks ad and analytics domains
   excelReader.js             Reads login data from Excel
+  screenshotHelper.js        Captures and organizes screenshot files
 TestData/
-  login_test_data.xlsx       Login test data
   practiceFormData.json      Practice form test data
   sample-image.jpg           Sample form upload
 playwright.config.js         Base URL, browser, timeout and reporter settings
 .env                         Environment configuration
+.env.example                 Environment configuration template
 .gitignore                   Files excluded from Git
 package.json                 Project dependencies
+package-lock.json            Locked npm dependency versions
+results.json                 Latest JSON test report
+results.xml                  Latest JUnit test report
+allure-results/              Latest raw Allure results
+allure-report/               Generated Allure HTML report
+playwright-report/           Generated Playwright HTML report
 ```
 
 ## Critical functionalities covered
@@ -128,21 +138,12 @@ package.json                 Project dependencies
 3. **Blog page**: article navigation, next button, and previous button
 4. **Learn page**: topic navigation and Python topic link
 5. **Contact page**: form fields, generated values, submission, and success message
-6. **Practice page**: login, keyboard navigation, lazy loading, and responsive ads
+
+The practice area spec currently creates Page Object instances but all practice-area test steps are commented out. The implementations remain available for activating individual scenarios.
 
 Additional Page Object implementations are available for web tables, dynamic properties, Shadow DOM, nested frames, spinners, practice forms, browser windows, alerts, widgets, sortable and selectable items, resizable elements, context menus, and infinite scrolling. Several of these steps are commented in `tests/test/projectTest.spec.js` and can be enabled individually.
 
 ## Test data
-
-### Login data
-
-Login tests read the `LoginData` worksheet from:
-
-```text
-TestData/login_test_data.xlsx
-```
-
-The login row index is passed to `loginWithExcelData()`. Keep the worksheet compatible with the `username` and `password` fields used by the login Page Object.
 
 ### Practice form data
 
@@ -176,7 +177,8 @@ Test data files can be changed without modifying the test specification.
 
 - Advertising and analytics requests are blocked before every test by `utils/adBlock.js`.
 - The test configuration currently uses Chromium in headed mode.
-- Screenshots, videos, and traces are not enabled in `playwright.config.js` unless those options are uncommented.
+- Failed tests retain screenshots, videos, and traces through `playwright.config.js`.
+- The custom test fixture in `fixtures/testFixtures.js` creates an additional full-page screenshot in `screenshots/failures/` when a test fails.
 - Do not commit real passwords or private credentials.
 - Generated folders such as `node_modules/`, `test-results/`, `playwright-report/`, `allure-results/`, and `allure-report/` should remain excluded from source control.
 

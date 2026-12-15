@@ -1,63 +1,6 @@
-<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="16.857419999999998">
-<testsuite name="test\projectTest.spec.js" timestamp="2026-12-15T05:36:19.893Z" hostname="" tests="1" failures="1" skipped="0" time="13.606" errors="0">
-<testcase name="Home page Test" classname="test\projectTest.spec.js" time="13.606">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|test-results\test-projectTest-Home-page-Test\test-failed-1.png]]
-
-[[ATTACHMENT|test-results\test-projectTest-Home-page-Test\video.webm]]
-
-[[ATTACHMENT|test-results\test-projectTest-Home-page-Test\error-context.md]]
-
-[[ATTACHMENT|test-results\test-projectTest-Home-page-Test\trace.zip]]
-]]>
-</system-out>
-<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
-<![CDATA[  test\projectTest.spec.js:44:1 › Home page Test ───────────────────────────────────────────────────
-
-    Error: expect(page).toHaveURL(expected) failed
-
-    Expected pattern: /learn/i
-    Received string:  "https://www.xqa.io/practice"
-    Timeout: 6000ms
-
-    Call log:
-      - Expect "toHaveURL" with timeout 6000ms
-        15 × locator resolved to <html lang="en">…</html>
-           - unexpected value "https://www.xqa.io/practice"
-
-
-       at pages\homePage.js:21
-
-      19 |         await this.startPracticingLink.click();
-      20 |         // await expect(this.page).toHaveURL(/practice/i);
-    > 21 |         await expect(this.page).toHaveURL(/learn/i);
-         |                                 ^
-      22 |     }
-      23 |
-      24 |     async scrollToAndVerifyBlogSectionHeading() {
-        at HomePage.clickStartPracticingLink (C:\Capstone Project\tests\pages\homePage.js:21:33)
-        at C:\Capstone Project\tests\test\projectTest.spec.js:49:5
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\test-projectTest-Home-page-Test\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\test-projectTest-Home-page-Test\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\test-projectTest-Home-page-Test\error-context.md
-
-    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
-    ..\test-results\test-projectTest-Home-page-Test\trace.zip
-    Usage:
-
-        npx playwright show-trace ..\test-results\test-projectTest-Home-page-Test\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-]]>
-</failure>
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="11.975703000000001">
+<testsuite name="test\projectTest.spec.js" timestamp="2026-12-15T05:56:54.560Z" hostname="" tests="1" failures="0" skipped="0" time="8.78" errors="0">
+<testcase name="Home page Test" classname="test\projectTest.spec.js" time="8.78">
 </testcase>
 </testsuite>
 </testsuites>
