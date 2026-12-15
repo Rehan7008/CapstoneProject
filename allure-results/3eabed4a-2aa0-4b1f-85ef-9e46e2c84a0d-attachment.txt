@@ -1,3 +1,0 @@
-Invalid login message: Invalid username or password!
-Initial loaded count: 12/20
-Updated loaded count: 20/20

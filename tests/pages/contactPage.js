@@ -1,4 +1,4 @@
-const {test, expect} = require('@playwright/test');
+const { expect} = require('@playwright/test');
 const { faker } = require('@faker-js/faker');
 
 exports.ContactPage = class ContactPage {

@@ -1,6 +1,12 @@
 {
   "config": {
-    "argv": [],
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Capstone Project\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "-g",
+      "Home page Test"
+    ],
     "configFile": "C:\\Capstone Project\\playwright.config.js",
     "rootDir": "C:/Capstone Project/tests",
     "failOnFlakyTests": false,
@@ -56,7 +62,10 @@
           "headless": false,
           "launchOptions": {
             "slowMo": 1000
-          }
+          },
+          "video": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure"
         },
         "dependencies": [],
         "ignoreSnapshots": false,
@@ -98,8 +107,8 @@
     },
     "shard": null,
     "tags": [],
-    "updateSnapshots": "missing",
-    "updateSourceMethod": "3way",
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
     "version": "1.65.2",
     "workers": 8,
     "webServer": null
@@ -110,70 +119,96 @@
       "file": "test/projectTest.spec.js",
       "column": 0,
       "line": 0,
-      "specs": [],
-      "suites": [
+      "specs": [
         {
-          "title": "Practice Page ",
-          "file": "test/projectTest.spec.js",
-          "line": 85,
-          "column": 6,
-          "specs": [
+          "title": "Home page Test",
+          "ok": false,
+          "tags": [],
+          "tests": [
             {
-              "title": "activites inside practice page",
-              "ok": true,
-              "tags": [],
-              "tests": [
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
                 {
-                  "timeout": 300000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "",
-                  "projectName": "",
-                  "results": [
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13606,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/learn/i\u001b[39m\nReceived string:  \u001b[31m\"https://www.xqa.io/practice\"\u001b[39m\nTimeout: 6000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 6000ms\u001b[22m\n\u001b[2m    15 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.xqa.io/practice\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/learn/i\u001b[39m\nReceived string:  \u001b[31m\"https://www.xqa.io/practice\"\u001b[39m\nTimeout: 6000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 6000ms\u001b[22m\n\u001b[2m    15 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.xqa.io/practice\"\u001b[22m\n\n    at HomePage.clickStartPracticingLink (C:\\Capstone Project\\tests\\pages\\homePage.js:21:33)\n    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:49:5",
+                    "location": {
+                      "file": "C:\\Capstone Project\\tests\\pages\\homePage.js",
+                      "column": 33,
+                      "line": 21
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mpages\\homePage.js:21\n\n \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mstartPracticingLink\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m         \u001b[90m// await expect(this.page).toHaveURL(/practice/i);\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/learn/i\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m     }\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[36masync\u001b[39m scrollToAndVerifyBlogSectionHeading() {"
+                  },
+                  "errors": [
                     {
-                      "workerIndex": 3,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 11002,
-                      "errors": [],
-                      "stdout": [
-                        {
-                          "text": "Result message: Last Action: You clicked \"Edit\"\n"
-                        }
-                      ],
-                      "stderr": [],
-                      "retry": 0,
-                      "steps": [
-                        {
-                          "title": "Context Menu tests",
-                          "duration": 10366
-                        }
-                      ],
-                      "startTime": "2026-12-14T17:50:56.218Z",
-                      "annotations": [],
-                      "attachments": []
+                      "location": {
+                        "file": "C:\\Capstone Project\\tests\\pages\\homePage.js",
+                        "column": 33,
+                        "line": 21
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/learn/i\u001b[39m\nReceived string:  \u001b[31m\"https://www.xqa.io/practice\"\u001b[39m\nTimeout: 6000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 6000ms\u001b[22m\n\u001b[2m    15 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.xqa.io/practice\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mpages\\homePage.js:21\n\n \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mstartPracticingLink\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m         \u001b[90m// await expect(this.page).toHaveURL(/practice/i);\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/learn/i\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m     }\n \u001b[90m 23 |\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[36masync\u001b[39m scrollToAndVerifyBlogSectionHeading() {\n\u001b[2m    at HomePage.clickStartPracticingLink (C:\\Capstone Project\\tests\\pages\\homePage.js:21:33)\u001b[22m\n\u001b[2m    at C:\\Capstone Project\\tests\\test\\projectTest.spec.js:49:5\u001b[22m"
                     }
                   ],
-                  "status": "expected"
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T05:36:21.196Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Capstone Project\\test-results\\test-projectTest-Home-page-Test\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Capstone Project\\test-results\\test-projectTest-Home-page-Test\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Capstone Project\\test-results\\test-projectTest-Home-page-Test\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Capstone Project\\test-results\\test-projectTest-Home-page-Test\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Capstone Project\\tests\\pages\\homePage.js",
+                    "column": 33,
+                    "line": 21
+                  }
                 }
               ],
-              "id": "a8267dcc07e757b5bfd8-3f4d097ccf53805ed679",
-              "file": "test/projectTest.spec.js",
-              "line": 86,
-              "column": 5
+              "status": "unexpected"
             }
-          ]
+          ],
+          "id": "a8267dcc07e757b5bfd8-31daa86040f904d81b36",
+          "file": "test/projectTest.spec.js",
+          "line": 44,
+          "column": 1
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-14T17:50:55.113Z",
-    "duration": 12784.319000000018,
-    "expected": 1,
+    "startTime": "2026-12-15T05:36:19.252Z",
+    "duration": 16857.42,
+    "expected": 0,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }

@@ -17,9 +17,9 @@ module.exports = defineConfig({
     launchOptions: {
       slowMo: 1000, // Delays each action by 1 second (1000ms)
     },
-    // video: 'retain-on-failure',
-    // screenshot: 'only-on-failure',
-    // trace: 'retain-on-failure',
+    video: 'retain-on-failure',
+    screenshot: 'only-on-failure',
+    trace: 'retain-on-failure',
   },
 
   // projects: [

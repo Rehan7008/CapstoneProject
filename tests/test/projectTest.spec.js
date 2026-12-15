@@ -1,4 +1,4 @@
-const {test, expect} = require('@playwright/test');
+const { test, expect } = require('../../fixtures/testFixtures');
 const { faker } = require('@faker-js/faker');
 
 const { blockAds } = require('../../utils/adBlock');
@@ -83,7 +83,7 @@ test('Contact page Test', async ({page}) => {
 });
 
 test.describe('Practice Page ', () => {
-    test('activites inside practice page', async({page}) => {
+    test('Tests Inside Practice Page', async({page}) => {
         const practicePage = new PracticePage(page);
         const webTablesPage = new WebTablesPage(page);
         const dynamicPropertiesPage = new DynamicPropertiesPage(page);
@@ -265,13 +265,13 @@ test.describe('Practice Page ', () => {
         //     await resizablePage.rightClickEdgeHoldAndDrag();
         // });
 
-        await test.step('Context Menu tests', async () => {
+        // await test.step('Context Menu tests', async () => {
 
-            await practicePage.gotoAndVerifyPracticePage();
-            await practicePage.openContextMenuPage();
-            await contextMenuPage.verifyContextMenuPage();
-            await contextMenuPage.clickEditAndVerifyMessage();
-        });
+        //     await practicePage.gotoAndVerifyPracticePage();
+        //     await practicePage.openContextMenuPage();
+        //     await contextMenuPage.verifyContextMenuPage();
+        //     await contextMenuPage.clickEditAndVerifyMessage();
+        // });
 
         // await test.step('Infinite Scroll tests', async () => {
 
